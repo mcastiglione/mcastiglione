@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84" role="img" aria-label="What I do">
+<text x="0" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" letter-spacing="2" fill="#E8501A">01</text>
+<text x="46" y="31" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif" font-size="32" fill="#16181D">What I do</text>
+<text x="46" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#8A8F98">Backends that stay up, pipelines that don't lose data.</text>
+<line x1="0" y1="82" x2="1200" y2="82" stroke="#E2DBD0" stroke-width="1.5"/>
+<line x1="0" y1="82" x2="80" y2="82" stroke="#E8501A" stroke-width="2.5"/>
+</svg>

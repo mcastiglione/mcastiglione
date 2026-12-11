@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="300" viewBox="0 0 580 300" role="img" aria-label="Celestial Almanac — Personal iPhone widgets that show the sun, moon phases, seasons and the sky for your current location.">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFDF9"/><stop offset="1" stop-color="#F3EEE6"/></linearGradient>
+<style>.s { animation: s 3.2s ease-in-out infinite; transform-origin: 534px 46px; } @keyframes s { 50% { opacity:.35; transform: scale(.82) } }</style></defs>
+<rect x="1" y="1" width="578" height="298" rx="18" fill="url(#g)" stroke="#E2DBD0" stroke-width="1.5"/>
+<rect x="1" y="30" width="3" height="56" rx="1.5" fill="#E8501A"/>
+<text x="32" y="50" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" letter-spacing="1.8" fill="#E8501A">06 · IOS WIDGETS</text>
+<text x="32" y="92" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif" font-size="31" fill="#16181D">Celestial Almanac</text>
+<g class="s"><circle cx="534" cy="46" r="5" fill="#E8501A"/></g>
+<circle cx="534" cy="46" r="11" fill="none" stroke="#E2DBD0"/>
+<text x="32" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#4A505B">Personal iPhone widgets that show the sun, moon phases,</text><text x="32" y="161" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#4A505B">seasons and the sky for your current location.</text>
+<rect x="32" y="242" width="110" height="30" rx="15" fill="#F1ECE4"/><text x="45" y="262" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13.5" fill="#4A505B">Scriptable</text><rect x="150.0" y="242" width="110" height="30" rx="15" fill="#F1ECE4"/><text x="163.0" y="262" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13.5" fill="#4A505B">JavaScript</text><rect x="268.0" y="242" width="102" height="30" rx="15" fill="#F1ECE4"/><text x="281.0" y="262" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13.5" fill="#4A505B">Astronomy</text>
+</svg>
