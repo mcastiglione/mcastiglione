@@ -1,80 +1,44 @@
-<!-- Profile README for github.com/mcastiglione — lives in the public repo mcastiglione/mcastiglione -->
+# Marco Castiglione
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img alt="Marco Castiglione — Senior backend & full-stack engineer, Buenos Aires" src="./assets/header-light.svg" width="100%">
-</picture>
+Software engineer · Buenos Aires, Argentina
 
-<br><br>
+I build software systems for a living and explore the possibilities of software beyond my professional work.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-about-dark.svg">
-  <img alt="01 — What I do" src="./assets/title-about-light.svg" width="100%">
-</picture>
+My engineering background spans banking, financial infrastructure, distributed systems and automation. My independent work brings together artificial intelligence, knowledge engineering, literature and music.
 
-I'm a backend and full-stack engineer with 10+ years of building production systems, mostly in **Go**, **Python** and **TypeScript**. I've worked across banking, fintech, blockchain and large-scale web automation, and these days I spend most of my time on **AI agent orchestration** at [ailabs.lat](https://ailabs.lat).
+[Website](https://ailabs.lat) · [LinkedIn](https://www.linkedin.com/in/marco-castiglione-632a40157/)
 
-- **Distributed systems** — event-driven services on Kafka, PostgreSQL and Redis, running on AWS and Kubernetes
-- **Data pipelines** — ingestion, processing and document workflows that need to be correct, not just fast
-- **Web automation** — Playwright and Puppeteer at scale, proxy rotation, self-healing scrapers
-- **AI agents** — multi-agent workflows, MCP integrations, retrieval and guardrails
+## Engineering
 
-<br>
+I work across the lifecycle of a system, from architecture and data modeling to deployment and production operations.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-stack-dark.svg">
-  <img alt="02 — Toolbox" src="./assets/title-stack-light.svg" width="100%">
-</picture>
+- **Financial infrastructure:** payment systems, backend services and reliable transaction processing.
+- **Systems engineering:** event-driven architecture, cloud infrastructure and infrastructure as code.
+- **Knowledge engineering:** document ingestion, semantic search, retrieval and the organization of large collections of texts.
+- **AI-native development:** coding agents, orchestration, specifications and automated verification.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img alt="Go, Python, TypeScript, Node.js, SQL · Kafka, PostgreSQL, Redis, gRPC · AWS, Kubernetes, Docker, Terraform, Azure · LLM agents, MCP, RAG, Playwright, Puppeteer" src="./assets/stack-light.svg" width="100%">
-</picture>
+## Independent work
 
-<br><br>
+### [Hafiz — Knowledge Engine](https://hafiz.info)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-projects-dark.svg">
-  <img alt="03 — Selected work" src="./assets/title-projects-light.svg" width="100%">
-</picture>
+A knowledge infrastructure project for classical wisdom literature. It brings together primary sources, textual editions, structured metadata and semantic retrieval, with an emphasis on preserving the provenance of knowledge.
 
-<br>
+Built around PostgreSQL, pgvector and document ingestion pipelines. I'm exploring how language models can help people navigate literary traditions without replacing the original texts.
 
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-control-room-dark.svg"><img alt="Control Room — loop-first AI development environment" src="./assets/project-control-room-light.svg" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-seeder-dark.svg"><img alt="Seeder — spec exploration and review tool" src="./assets/project-seeder-light.svg" width="49%"></picture>
-</p>
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-jurta-dark.svg"><img alt="JURTA — mobile-first real estate CRM" src="./assets/project-jurta-light.svg" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-photowiz-dark.svg"><img alt="PhotoWiz — AI photo studio" src="./assets/project-photowiz-light.svg" width="49%"></picture>
-</p>
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-hafiz-dark.svg"><img alt="Hafiz — knowledge platform for Sufi literature" src="./assets/project-hafiz-light.svg" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-celestial-almanac-dark.svg"><img alt="Celestial Almanac — iPhone sky widgets" src="./assets/project-celestial-almanac-light.svg" width="49%"></picture>
-</p>
+### Control Room — Agent-native engineering
 
-<br>
+An exploration of software development environments designed around coding agents rather than manual code editing. The focus is on specifications, feedback loops, orchestration and verification.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-experience-dark.svg">
-  <img alt="04 — Path so far" src="./assets/title-experience-light.svg" width="100%">
-</picture>
+What does engineering look like when writing code is no longer its principal bottleneck?
 
-<br>
+### Escolinha Musical da Rapunzel — Interactive music education
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/experience-dark.svg">
-  <img alt="ailabs.lat · Bloxtel · Really.com · Ethernity.live · Globant (JP Morgan) · SouthX · Banco Hipotecario" src="./assets/experience-light.svg" width="100%">
-</picture>
+An experimental music-learning game that combines storytelling, humor and interactive exercises in rhythm, guitar and music theory.
 
-<br>
+The objective is to make musical practice engaging without sacrificing the structure of a serious curriculum.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
-  <img alt="Hablo español · Falo português · I speak English" src="./assets/footer-light.svg" width="100%">
-</picture>
+## Beyond engineering
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/marco-castiglione-632a40157/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-FF6A2B?style=flat-square&labelColor=16181D&logo=linkedin&logoColor=white"></a>
-  <a href="https://ailabs.lat"><img alt="ailabs.lat" src="https://img.shields.io/badge/ailabs.lat-Work-FF6A2B?style=flat-square&labelColor=16181D&logo=googlechrome&logoColor=white"></a>
-</p>
+Music, mathematics, philosophy and languages. I'm interested in the ways different disciplines organize, transmit and preserve knowledge.
+
+Spanish · English · Portuguese
